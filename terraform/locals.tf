@@ -1,3 +1,3 @@
 locals {
-  cors_origins = ["*"]
+  cors_origins = ["https://${aws_cloudfront_distribution.cdn.domain_name}"]
 }
